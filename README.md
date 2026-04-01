@@ -9,8 +9,7 @@ Per eliminare il tuo account:
 3. Seleziona "Elimina account"
 
 Oppure invia una richiesta via email a:
-ossi.davide@gmail.com
-
+closy.smart.co@gmail.com
 Tutti i dati verranno eliminati entro 30 giorni.
 
 Dati eliminati:
